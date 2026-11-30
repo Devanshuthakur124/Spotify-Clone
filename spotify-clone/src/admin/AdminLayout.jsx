@@ -10,7 +10,7 @@ const AdminLayout = () => {
 <NavLink to="/admin/forms">Forms</NavLink>
 <NavLink to="/admin/product-list">ProductList</NavLink>
 </div>
-<div classname="p-4 w-4/5">
+<div className="p-4 w-4/5">
     <Outlet />
     </div>
     </div>
