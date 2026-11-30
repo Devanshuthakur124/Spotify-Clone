@@ -17,24 +17,20 @@ const AppRouter = () => {
   return (
     <BrowserRouter>
   <Navbar />
-        <Routes>
-            <Route path="/home" element={<Home />}></Route>
-            <Route path="/about" element={<About />}></Route>
-            <Route path="/signup" element={<Signup />}></Route>
-            <Route path="/signin" element={<Signin />}></Route>
-            
-
-            
-        </Routes>
-        <Routes>
-          <Route path="/admin" element={<AdminLayout/>}>
-          <Route index element={<Dashboard/>}></Route>
-          <Route path="users" element={<Users />}></Route>
-          <Route path="forms" element={<Forms />}></Route>
-          <Route path="product-list" element={<ProductList />}></Route>
-          <Route path="product/:id" element={<ProductDetails />}></Route>
-          </Route>
-        </Routes>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/home" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/signup" element={<Signup />} />
+        <Route path="/signin" element={<Signin />} />
+        <Route path="/admin" element={<AdminLayout />}>
+          <Route index element={<Dashboard />} />
+          <Route path="users" element={<Users />} />
+          <Route path="forms" element={<Forms />} />
+          <Route path="product-list" element={<ProductList />} />
+          <Route path="product/:id" element={<ProductDetails />} />
+        </Route>
+      </Routes>
     </BrowserRouter>
   )
 }
